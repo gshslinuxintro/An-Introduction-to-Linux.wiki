@@ -2,7 +2,7 @@
 
 ## Server architecture
 
-- Ubuntu 18.04 LTS
+- Ubuntu 18.04.5 LTS
 
 ## Resources
 - 40 x Intel(R) Xeon(R) CPU E5-2680 v2 @ 2.80GHz
