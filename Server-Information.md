@@ -12,6 +12,7 @@ Re-deployed in 2021.08.17.
 
 ## Storage Space
 - As of 2021.08.17.
+
 |Filesystem    |  1K-blocks |     Used |  Available | Use% | Mounted on        |
 |---|---|---|---|---|---|  
 |udev          |   49410300 |        0 |   49410300 |   0% | /dev              |
