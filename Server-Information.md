@@ -2,7 +2,7 @@
 Re-deployed in 2021.08.17.
 ## Server architecture
 
-- Ubuntu 20.04.5 LTS
+- Ubuntu 20.04.2 LTS
 
 ## Resources
 - Intel(R) Xeon E5-2680 v2 @ 40x 3.6GHz
